@@ -1,0 +1,280 @@
+import type { Course } from "./types";
+
+export const courses: Course[] = [
+  // Leadership & Management
+  {
+    id: "course-strategic-leadership",
+    slug: "strategic-leadership",
+    title: "Strategic Leadership Excellence",
+    categoryId: "cat-leadership",
+    level: "Advanced",
+    durationValue: 5,
+    durationUnit: "days",
+    description:
+      "This intensive programme equips senior leaders with the strategic thinking, decision-making and communication skills required to drive organisational performance in complex environments.",
+    outline: [
+      "Strategic thinking frameworks",
+      "Leading organisational change",
+      "Executive decision-making under uncertainty",
+      "Building high-performance cultures",
+      "Stakeholder influence and communication",
+    ],
+    objectives: [
+      "Apply advanced strategic frameworks to real business challenges",
+      "Lead complex change programmes with confidence",
+      "Communicate vision and strategy to diverse stakeholders",
+      "Build and sustain high-performance teams",
+    ],
+    whoShouldAttend: [
+      "Senior managers and directors",
+      "C-suite executives",
+      "High-potential leaders earmarked for senior roles",
+    ],
+    price: 3995,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Strategic Leadership Excellence",
+    featured: true,
+  },
+  {
+    id: "course-management-skills",
+    slug: "management-skills-new-managers",
+    title: "Management Skills for New Managers",
+    categoryId: "cat-leadership",
+    level: "Foundation",
+    durationValue: 3,
+    durationUnit: "days",
+    description:
+      "A practical programme for those newly promoted into management roles, covering the essential skills needed to lead teams, manage performance and deliver results.",
+    outline: [
+      "Transitioning from individual contributor to manager",
+      "Setting objectives and managing performance",
+      "Delegation and prioritisation",
+      "Giving and receiving feedback",
+      "Introduction to employment law and HR responsibilities",
+    ],
+    objectives: [
+      "Understand the shift in mindset required for management",
+      "Set clear objectives and hold teams accountable",
+      "Delegate effectively and manage time",
+      "Handle common management challenges",
+    ],
+    whoShouldAttend: [
+      "Newly appointed managers",
+      "Team leaders stepping up to management",
+      "Senior professionals preparing for their first management role",
+    ],
+    price: 1995,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Management Skills",
+    featured: false,
+  },
+
+  // Project Management
+  {
+    id: "course-pmp-prep",
+    slug: "pmp-exam-preparation",
+    title: "PMP® Exam Preparation",
+    categoryId: "cat-project",
+    level: "Professional",
+    durationValue: 5,
+    durationUnit: "days",
+    description:
+      "A comprehensive preparatory programme aligned to the PMI PMBOK® Guide, designed to equip candidates with the knowledge and exam techniques needed to pass the PMP® certification examination.",
+    outline: [
+      "PMI framework and project lifecycle",
+      "Integration, scope, schedule and cost management",
+      "Quality, resource and communication management",
+      "Risk, procurement and stakeholder management",
+      "Agile/hybrid approaches and exam simulation",
+    ],
+    objectives: [
+      "Understand all PMI knowledge areas and process groups",
+      "Apply project management concepts to scenario-based questions",
+      "Practise full-length mock examinations",
+      "Develop a personalised study plan",
+    ],
+    whoShouldAttend: [
+      "Experienced project managers seeking PMP® certification",
+      "Programme and portfolio managers",
+      "Project management professionals with 3+ years' experience",
+    ],
+    price: 2495,
+    currency: "GBP",
+    certificateAwarded: "PMP® Exam Preparation Certificate of Completion",
+    prerequisites: "Minimum 3 years of project management experience and 35 hours of PM education.",
+    featured: true,
+  },
+  {
+    id: "course-agile-scrum",
+    slug: "agile-scrum-master",
+    title: "Agile & Scrum Master Certification",
+    categoryId: "cat-project",
+    level: "Intermediate",
+    durationValue: 3,
+    durationUnit: "days",
+    description:
+      "A hands-on programme covering the Agile manifesto, Scrum framework and the practical skills needed to facilitate Scrum ceremonies and coach Agile teams.",
+    outline: [
+      "Agile principles and manifesto",
+      "Scrum roles, artefacts and events",
+      "Sprint planning, reviews and retrospectives",
+      "Kanban and scaling Agile",
+      "Scrum Master coaching techniques",
+    ],
+    objectives: [
+      "Understand and apply the Scrum framework",
+      "Facilitate Scrum ceremonies effectively",
+      "Coach teams towards self-organisation",
+      "Prepare for Scrum Master certification",
+    ],
+    whoShouldAttend: [
+      "Project managers transitioning to Agile",
+      "Team leads and product owners",
+      "IT and technology professionals",
+    ],
+    price: 1895,
+    currency: "GBP",
+    certificateAwarded: "Agile & Scrum Master Certificate",
+    featured: false,
+  },
+
+  // Finance & Accounting
+  {
+    id: "course-finance-non-finance",
+    slug: "finance-for-non-finance-managers",
+    title: "Finance for Non-Finance Managers",
+    categoryId: "cat-finance",
+    level: "Foundation",
+    durationValue: 3,
+    durationUnit: "days",
+    description:
+      "This programme demystifies financial management for professionals from non-financial backgrounds, enabling them to read financial statements, manage budgets and make informed business decisions.",
+    outline: [
+      "Understanding financial statements",
+      "Budgeting and forecasting",
+      "Working capital and cash flow management",
+      "Investment appraisal techniques",
+      "Financial risk and control",
+    ],
+    objectives: [
+      "Read and interpret balance sheets, P&L and cash flow statements",
+      "Build and manage departmental budgets",
+      "Evaluate investment proposals using NPV and IRR",
+      "Communicate confidently with finance teams",
+    ],
+    whoShouldAttend: [
+      "Managers without a finance background",
+      "Engineers, HR, marketing and operations professionals",
+      "Senior executives who need stronger financial literacy",
+    ],
+    price: 1895,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Finance for Non-Finance Managers",
+    featured: false,
+  },
+
+  // Human Resources
+  {
+    id: "course-strategic-hr",
+    slug: "strategic-hr-management",
+    title: "Strategic HR Management",
+    categoryId: "cat-hr",
+    level: "Advanced",
+    durationValue: 5,
+    durationUnit: "days",
+    description:
+      "An advanced programme for HR professionals seeking to align people strategy with organisational goals, lead talent management initiatives and measure HR's contribution to business performance.",
+    outline: [
+      "HR as a strategic business partner",
+      "Workforce planning and talent acquisition",
+      "Performance management and reward strategy",
+      "Learning and organisational development",
+      "HR analytics and measurement",
+    ],
+    objectives: [
+      "Design and implement a people strategy aligned to business objectives",
+      "Lead talent management and succession planning programmes",
+      "Apply HR analytics to evidence-based decision-making",
+      "Influence senior stakeholders on people matters",
+    ],
+    whoShouldAttend: [
+      "Senior HR managers and HR directors",
+      "HR business partners",
+      "Talent management professionals",
+    ],
+    price: 3495,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Strategic HR Management",
+    featured: false,
+  },
+
+  // Procurement & Supply Chain
+  {
+    id: "course-procurement-strategy",
+    slug: "procurement-strategy-management",
+    title: "Procurement Strategy & Management",
+    categoryId: "cat-procurement",
+    level: "Intermediate",
+    durationValue: 5,
+    durationUnit: "days",
+    description:
+      "This programme covers the full procurement lifecycle from category strategy and supplier selection through to contract management and performance measurement.",
+    outline: [
+      "Category management and spend analysis",
+      "Supplier evaluation and selection",
+      "Negotiation strategy and tactics",
+      "Contract management and performance",
+      "Sustainable and ethical procurement",
+    ],
+    objectives: [
+      "Develop and implement category strategies",
+      "Run competitive sourcing exercises and evaluate bids",
+      "Negotiate effectively with suppliers",
+      "Manage contracts and supplier relationships",
+    ],
+    whoShouldAttend: [
+      "Procurement managers and category managers",
+      "Supply chain professionals",
+      "Contract managers",
+    ],
+    price: 2995,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Procurement Strategy & Management",
+    featured: true,
+  },
+
+  // Oil, Gas & Energy
+  {
+    id: "course-oil-gas-operations",
+    slug: "oil-gas-operations-management",
+    title: "Oil & Gas Operations Management",
+    categoryId: "cat-oil-gas",
+    level: "Intermediate",
+    durationValue: 5,
+    durationUnit: "days",
+    description:
+      "A comprehensive programme covering upstream, midstream and downstream operations, asset management, HSE and the commercial dimensions of oil and gas business.",
+    outline: [
+      "Upstream exploration and production",
+      "Midstream transport and storage",
+      "Downstream refining and petrochemicals",
+      "Asset integrity and maintenance management",
+      "HSE, sustainability and energy transition",
+    ],
+    objectives: [
+      "Understand the oil and gas value chain end to end",
+      "Apply asset management principles in operations",
+      "Manage HSE obligations and industry standards",
+      "Assess the impact of energy transition on operations",
+    ],
+    whoShouldAttend: [
+      "Operations managers in oil and gas",
+      "Engineers moving into management roles",
+      "Government officials and regulators in the energy sector",
+    ],
+    price: 3495,
+    currency: "GBP",
+    certificateAwarded: "Certificate in Oil & Gas Operations Management",
+    featured: true,
+  },
+];

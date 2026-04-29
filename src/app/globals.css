@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-800 antialiased;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+  h1, h2, h3, h4 {
+    @apply font-bold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-brand-blue text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center border-2 border-brand-blue text-brand-blue px-6 py-3 rounded-xl font-semibold hover:bg-brand-blue hover:text-white transition-colors;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center bg-brand-gold text-brand-navy px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition-colors;
+  }
+  .badge-status-available {
+    @apply bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+  .badge-status-limited {
+    @apply bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+  .badge-status-full {
+    @apply bg-red-100 text-red-700 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+  .badge-level {
+    @apply bg-brand-blue-light text-brand-blue text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
